@@ -1,4 +1,13 @@
 <?php
-    require_once('../config.php');
-    require_once('../model/product-repository');
-    require_once('../view/list-product-view.php');
+
+// je récupère le repostory (le fichier qui gère l'accès aux données) avec des fonctions
+// me permettant de récupérer / filtrer les données
+require_once('../model/repository.php');
+
+
+
+
+// dans ma view, j'utiliserai le tableau de produits publiés
+// au lieu du tableau de produit, pour ne pas avoir à faire de vérification dans la view
+// je fais au max les vérifications dans le controleur
+require_once('../view/list-product-view.php');

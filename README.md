@@ -4,15 +4,15 @@ A small exercise built in vanilla PHP (no framework) to practice the MVC pattern
 
 ## What it does
 
-- Create a product
 - List products
+- View a single product's details
+- Create a product
 
 ## Structure
 
 - `controller/` — request handling
 - `model/` — data layer
-- `view/` — templates
-- `config.php` — basic error display setup
+- `view/` — templates, including reusable partials
 
 ## Notes
 

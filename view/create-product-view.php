@@ -1,61 +1,41 @@
-<!DOCTYPE html>
-<html lang="fr">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Electro Piscine</title>
+<html>
 
-    <link rel="stylesheet" href="../assets/style.css">
+<body>
+<?php require_once('partial/_header.php'); ?>
 
-  </head>
-  <body>
+<h1>Créer un produit</h1>
 
-  <header class="header">
-  </header>
-
-  <main>
-  <form>
-
-    <div>
-      <label>Title
-        <input type="text" name="title" />
-      </label>
-    </div>
-
-    <div>
-      <label>Prix Promo
-        <input type="text" name="promotionPrice" />
-      </label>
-    </div>
-
-    <div>
-      <label>Prix
-        <input type="text" name="price" />
-      </label>
-    </div>
-
-    <div>
-      <label>Image
-        <input type="text" name="image" />
-      </label>
-    </div>
-
-    <div>
-      <label>Category
-        <input type="text" name="category" />
-      </label>
-    </div>
-
-    <button type="submit" >Créer le produit</button>
-    
-
-  </form>
+<h3><?php echo $message; ?></h3>
 
 
+<form method="post">
 
-  </main>
+	<label>Titre
+		<input type="text" name="title">
+	</label>
+
+	<label>Prix
+		<input type="number" name="price">
+	</label>
+
+	<label>Prix promo
+		<input type="number" name="promoPrice">
+	</label>
+
+	<label>Catégorie
+		<input type="text" name="category">
+	</label>
+
+	<label>Image
+		<input type="text" name="image">
+	</label>
+
+	<button type="submit">Valider</button>
+
+
+</form>
 
 </body>
+
 </html>
-    
+</html>

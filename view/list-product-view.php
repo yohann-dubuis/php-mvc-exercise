@@ -1,55 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Electro Piscine</title>
+<html>
 
-
-    <link rel="stylesheet" href="../assets/style.css">
-
-
-</head>
 <body>
-    <header class="header">
-        
-    </header>
 
-    <main>
-        <section>
-    <?php foreach($products as $product) {
-        
-        if ($product["isPublished"]); {?>
-        
-        <article>
-        
-            <h2><?php echo $product["title"]; ?> </h2>
-            <p><?php echo $product ["price"];?> </p>
-            <p><?php echo $product ["promotionPrice"];?> </p>
-            <img src="<?php echo $product ["image"];?>">
-            <p><?php echo $product ["category"];?> </p>
-       
-        </article>
-   <?php } ?>
- <?php } ?>
-        </section>
+<?php require_once('partial/header.php'); ?>
 
+<main>
 
+<form>
 
-    </main>
-    
+	<label>Trier les produits par :
+		<select name="sort">
+			<option value="date">Date</option>
+			<option value="title">Titre</option>
+			<option value="price">Prix</option>
+		</select>
+	</label>
 
+	<input type="submit" />
 
+</form>
 
+<?php foreach($products as $index => $product) { ?>
+
+	<p><?php echo $product["title"]; ?></p>
+	<p><?php echo $product["price"]; ?></p>
+	<p><?php echo $product["promotionPrice"]; ?></p>
+	<img src="<?php echo $product["image"]; ?>" />
+	<p><?php echo $product["category"]; ?></p>
+	<p><?php echo $product["publishedAt"]->format('Y-m-d'); ?></p>
+	<a href="http://localhost/php-piscine-ecommerce/controller/show-product-controller.php?index=<?php echo $index; ?>">Voir le Produit</a>
 
 
+<?php } ?>
 
-
-
-
-
-
-
+</main>
 
 </body>
 </html>
